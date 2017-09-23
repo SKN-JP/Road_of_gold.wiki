@@ -3,7 +3,6 @@
 
 [もし、動作が分からない場合はこちらから気軽に質問してください！](https://github.com/SKN-JP/Road-of-Gold/issues)
 ##  print(anyData)
-### overview
     引数のデータをウィンドウ上に出力します
     予期せぬバグ対策用などデバッグ用に使うといいでしょう
 ### sample
@@ -15,7 +14,6 @@ print(true) --boolean型の出力もできます
    
 
 ##  output(anyData)
-### overview
     引数のデータをログ上に出力(.logファイルに出力)します
     予期せぬバグ対策用などデバッグ用に使うといいでしょう
 ### sample
@@ -26,7 +24,6 @@ print(true) --boolean型の出力もできます
 ```
 
 ##  addScuttle(title, document, button)
-### overview
     引数のデータを利用してイベントウィンドウを作ります
     titleはタイトルとして使うテキストを、
     documentは本文として使うテキストを、
@@ -42,7 +39,6 @@ print(true) --boolean型の出力もできます
 ```
 
 ##  getMapPath()
-### overview
     マップファイルへのパスを取得します
     例:assets/map/europe/
     これはマップ名が変わり、ファイルパスが変更されても問題なく動作するために活用されます。
@@ -55,7 +51,6 @@ print(true) --boolean型の出力もできます
 ```
 
 ##  setBGM(filePath, volume)
-### overview
     filePathの音楽ファイルをRoad of GoldのBGMとして再生します。
     playAudio()との違いはループすること、複数のBGMは再生されないことです。
     すでに再生されている場合、上書きして再生されます。
@@ -81,7 +76,6 @@ print(true) --boolean型の出力もできます
 ```
 
 ##  playAudio(filePath)
-### overview
     filePathの音声ファイルを再生します
     setBGM()との違いは複数のAudioを再生可能なことです。
     すでに再生されていて呼び出されても止まることはありません。
@@ -101,7 +95,6 @@ print(true) --boolean型の出力もできます
 
 
 ##  getDate()
-### overview
     日付を返す。
 ### sample
 ```lua
