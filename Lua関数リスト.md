@@ -3,8 +3,8 @@
 
 [もし、動作が分からない場合はこちらから気軽に質問してください！](https://github.com/SKN-JP/Road-of-Gold/issues)
 ##  print(anyData)
-    引数のデータをウィンドウ上に出力します
-    予期せぬバグ対策用などデバッグ用に使うといいでしょう
+引数のデータをウィンドウ上に出力します  
+予期せぬバグ対策用などデバッグ用に使うといいでしょう  
 ### sample
 ```lua
 a = 412
@@ -14,8 +14,8 @@ print(true) --boolean型の出力もできます
    
 
 ##  output(anyData)
-    引数のデータをログ上に出力(.logファイルに出力)します
-    予期せぬバグ対策用などデバッグ用に使うといいでしょう
+引数のデータをログ上に出力(.logファイルに出力)します  
+予期せぬバグ対策用などデバッグ用に使うといいでしょう  
 ### sample
 ```lua
     a = 412
@@ -24,11 +24,11 @@ print(true) --boolean型の出力もできます
 ```
 
 ##  addScuttle(title, document, button)
-    引数のデータを利用してイベントウィンドウを作ります
-    titleはタイトルとして使うテキストを、
-    documentは本文として使うテキストを、
-    buttonはボタンとして使うテキストを
-    それぞれ代入してください。
+引数のデータを利用してイベントウィンドウを作ります  
+titleはタイトルとして使うテキストを、  
+documentは本文として使うテキストを、  
+buttonはボタンとして使うテキストを  
+それぞれ代入してください。  
 ### sample
 ```lua
     --localはローカル変数として宣言する時に使います
@@ -39,10 +39,10 @@ print(true) --boolean型の出力もできます
 ```
 
 ##  getMapPath()
-    マップファイルへのパスを取得します
-    例:assets/map/europe/
-    これはマップ名が変わり、ファイルパスが変更されても問題なく動作するために活用されます。
-    特にマップフォルダ内のアセットを読み込む際に重要です
+マップファイルへのパスを取得します  
+例:assets/map/europe/  
+これはマップ名が変わり、ファイルパスが変更されても問題なく動作するために活用されます。  
+特にマップフォルダ内のアセットを読み込む際に重要です  
 ### sample
 ```lua
     mapPath = getMapPath()  --マップファイルのパスを取得
@@ -51,11 +51,11 @@ print(true) --boolean型の出力もできます
 ```
 
 ##  setBGM(filePath, volume)
-    filePathの音楽ファイルをRoad of GoldのBGMとして再生します。
-    playAudio()との違いはループすること、複数のBGMは再生されないことです。
-    すでに再生されている場合、上書きして再生されます。
-    volumeは音量で、0.0～1.0の間で指定します。省略時は1.0となります。
-    返り値はboolean型で再生に失敗するとfalseを返します
+filePathの音楽ファイルをRoad of GoldのBGMとして再生します。  
+playAudio()との違いはループすること、複数のBGMは再生されないことです。  
+すでに再生されている場合、上書きして再生されます。  
+volumeは音量で、0.0～1.0の間で指定します。省略時は1.0となります。  
+返り値はboolean型で再生に失敗するとfalseを返します  
 ### sample1
 ```lua
     setBGM("assets/BGM/music.mp3")  --music.mp3を再生します
@@ -76,11 +76,11 @@ print(true) --boolean型の出力もできます
 ```
 
 ##  playAudio(filePath)
-    filePathの音声ファイルを再生します
-    setBGM()との違いは複数のAudioを再生可能なことです。
-    すでに再生されていて呼び出されても止まることはありません。
-    主に効果音として使われることを想定しています。
-    返り値はboolean型で再生に失敗するとfalseを返します
+filePathの音声ファイルを再生します  
+setBGM()との違いは複数のAudioを再生可能なことです。  
+すでに再生されていて呼び出されても止まることはありません。  
+主に効果音として使われることを想定しています。  
+返り値はboolean型で再生に失敗するとfalseを返します  
 ### sample1
 ```lua
     playAudio("assets/sound/s01.mp3")  --s01.mp3を再生します
@@ -95,7 +95,7 @@ print(true) --boolean型の出力もできます
 
 
 ##  getDate()
-    日付を返す。
+日付を返します。  
 ### sample
 ```lua
     year, month, day = getDate();   --日付の取得
