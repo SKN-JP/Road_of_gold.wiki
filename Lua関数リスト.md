@@ -1,6 +1,3 @@
-
-# Lua関数リスト
-
 [もし、動作が分からない場合はこちらから気軽に質問してください！](https://github.com/SKN-JP/Road-of-Gold/issues)
 ##  print(anyData)
 引数のデータをウィンドウ上に出力します  
